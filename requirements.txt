@@ -55,7 +55,7 @@ starlette==0.48.0
 typer==0.20.0
 typing-extensions==4.15.0
 typing-inspection==0.4.2
-ujson==5.11.0
+ujson==6.0.0
 urllib3==2.3.0
 uvicorn==0.38.0
 uvloop==0.22.1
